@@ -1,0 +1,28 @@
+{
+  "source": "DORA (Digital Operational Resilience Act, Regulation 2022/2554)",
+  "effective_date": "2025-01-17",
+  "version": "1.0",
+  "updated_at": "2025-12-01",
+  "sections": [
+    {
+      "title": "Article 5 - ICT Risk Management Framework",
+      "text": "Financial entities shall have in place an internal governance and control framework that ensures an effective and prudent management of ICT risk. The management body shall define, approve, oversee and be responsible for the implementation of all arrangements related to ICT risk management."
+    },
+    {
+      "title": "Article 8 - Identification of ICT Risk",
+      "text": "Financial entities shall identify, classify and adequately document all ICT supported business functions, roles and responsibilities, the information assets and ICT assets supporting those functions."
+    },
+    {
+      "title": "Article 11 - Response and Recovery",
+      "text": "Financial entities shall put in place a comprehensive ICT business continuity policy. They shall implement ICT response and recovery plans which enable quick recovery with limited impact."
+    },
+    {
+      "title": "Article 25 - Third-Party ICT Risk",
+      "text": "Financial entities shall manage ICT third-party risk as an integral component of ICT risk within their ICT risk management framework. They shall adopt a strategy on ICT third-party risk and regularly review it."
+    },
+    {
+      "title": "Article 26 - Concentration Risk",
+      "text": "When assessing ICT concentration risk, financial entities shall take into account whether contracts with ICT third-party service providers could lead to critical or important function dependencies on a limited number of providers."
+    }
+  ]
+}

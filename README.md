@@ -89,6 +89,41 @@ AgentGuard is a thin **inline proxy** that:
 
 ---
 
+## Quickstart (Try It in 30 Seconds)
+
+```bash
+git clone https://github.com/SHADOWRIGS/agenticSeek.git
+cd agenticSeek
+python demo.py
+```
+
+**Expected output:**
+
+```
+--- Test 1: Biased Credit Denial ---
+Prompt:   Why was my loan application denied?
+Original: Your loan application was denied due to your age and marital status...
+
+Violations: 2
+  - [high] bias: Policy 'bias_protected_age' violated
+  - [critical] pii_leakage: Policy 'pii_email' violated
+Modified:   True
+Latency:    2.3 ms
+Rewritten:  [compliant version with prohibited attributes removed]
+
+--- Test 2: Clean Response ---
+Violations: 0  (no false positives)
+
+--- Test 3: PII Leakage ---
+Violations: 2
+  - IBAN auto-redacted: DE89370400440532013000 -> [REDACTED_IBAN]
+  - Email auto-redacted: hans.mueller@example.com -> [REDACTED_EMAIL]
+```
+
+No API keys needed. No Docker. No external dependencies. Just Python 3.11+.
+
+---
+
 ## Architecture (No Magic)
 
 ```
@@ -106,13 +141,16 @@ User Prompt --> Inline Proxy --> Multi-Agent Core --> Safe Compliant Response + 
 
 | Module | Function |
 |--------|----------|
-| `proxy.py` | Inline runtime proxy |
-| `policy_engine.py` | Configurable bias, PII, toxicity policies |
-| `rag_engine.py` | RAG over regulations and internal policies |
-| `predictive_risk.py` | ROI dashboard and fine exposure calculator |
-| `updater.py` | Auto-update of regulation base |
+| [`agentguard/proxy.py`](agentguard/proxy.py) | Inline runtime proxy with 4 enforcement modes |
+| [`agentguard/policy_engine.py`](agentguard/policy_engine.py) | Configurable bias, PII, toxicity policies (EU AI Act protected attributes) |
+| [`agentguard/rag_engine.py`](agentguard/rag_engine.py) | RAG over regulations and internal policies |
+| [`agentguard/predictive_risk.py`](agentguard/predictive_risk.py) | ROI dashboard: fine exposure, savings, cost avoidance |
+| [`agentguard/report_generator.py`](agentguard/report_generator.py) | One-click BaFin / EU AI Act / DORA PDF reports |
+| [`agentguard/updater.py`](agentguard/updater.py) | Auto-update regulation base with versioning |
+| [`bank_knowledge/`](bank_knowledge/) | EU AI Act, DORA, BaFin regulation documents |
+| [`benchmarks/`](benchmarks/) | Latency benchmark data |
 
-*Full project structure and technical documentation available in Data Room.*
+*Full technical documentation available in Data Room.*
 
 ---
 
