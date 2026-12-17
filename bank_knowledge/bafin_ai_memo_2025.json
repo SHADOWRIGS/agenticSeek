@@ -1,0 +1,24 @@
+{
+  "source": "BaFin Supervisory Memo on AI in Financial Services (2025-12-07)",
+  "effective_date": "2025-12-07",
+  "version": "1.0",
+  "updated_at": "2025-12-07",
+  "sections": [
+    {
+      "title": "Vendor Concentration Risk for AI Systems",
+      "text": "Financial institutions must assess and mitigate concentration risk arising from dependence on a limited number of AI model providers. Institutions should demonstrate ability to switch providers without material disruption to critical functions."
+    },
+    {
+      "title": "Explainability Requirements",
+      "text": "AI systems used in customer-facing decisions (credit scoring, insurance underwriting, complaint resolution) must produce explanations that are comprehensible to the affected customer. Institutions must maintain audit trails of AI-generated decisions."
+    },
+    {
+      "title": "Real-Time Monitoring",
+      "text": "Institutions deploying AI agents in production must implement continuous monitoring of model outputs for bias, accuracy degradation, and policy compliance. Monitoring must operate in real-time with documented response procedures for detected anomalies."
+    },
+    {
+      "title": "Operational Resilience of AI Systems",
+      "text": "AI systems classified as critical must demonstrate operational resilience under stress conditions. Latency requirements must be documented and enforced. Fallback procedures must be in place for AI system failures."
+    }
+  ]
+}

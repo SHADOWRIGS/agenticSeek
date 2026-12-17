@@ -1,0 +1,36 @@
+{
+  "source": "EU AI Act (Regulation 2024/1689)",
+  "effective_date": "2026-08-02",
+  "version": "1.0",
+  "updated_at": "2025-12-01",
+  "sections": [
+    {
+      "title": "Article 5 - Prohibited AI Practices",
+      "text": "AI systems that deploy subliminal techniques, exploit vulnerabilities of specific groups, perform social scoring by public authorities, or use real-time remote biometric identification in publicly accessible spaces are prohibited. Violations carry fines up to EUR 35 million or 7% of worldwide annual turnover."
+    },
+    {
+      "title": "Article 6 - High-Risk AI Systems Classification",
+      "text": "AI systems used in credit scoring, insurance pricing, employment decisions, law enforcement, migration management, and administration of justice are classified as high-risk and subject to conformity assessment requirements."
+    },
+    {
+      "title": "Article 9 - Risk Management System",
+      "text": "Providers of high-risk AI systems shall establish, implement, document and maintain a risk management system. The risk management system shall be a continuous iterative process run throughout the entire lifecycle of a high-risk AI system."
+    },
+    {
+      "title": "Article 10 - Data and Data Governance",
+      "text": "Training, validation and testing data sets shall be subject to appropriate data governance and management practices. These include examination of possible biases that are likely to affect health and safety of persons, have a negative impact on fundamental rights, or lead to discrimination prohibited under Union law."
+    },
+    {
+      "title": "Article 13 - Transparency and Information",
+      "text": "High-risk AI systems shall be designed and developed in such a way as to ensure that their operation is sufficiently transparent to enable deployers to interpret the system's output and use it appropriately."
+    },
+    {
+      "title": "Article 14 - Human Oversight",
+      "text": "High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which the AI system is in use."
+    },
+    {
+      "title": "Article 72 - Fines",
+      "text": "Non-compliance with prohibited AI practices: up to EUR 35 million or 7% of total worldwide annual turnover. Non-compliance with high-risk requirements: up to EUR 15 million or 3% of turnover. Supply of incorrect information: up to EUR 7.5 million or 1.5% of turnover."
+    }
+  ]
+}
