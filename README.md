@@ -122,6 +122,26 @@ Violations: 2
 
 No API keys needed. No Docker. No external dependencies. Just Python 3.11+.
 
+### Run as API Server
+
+```bash
+pip install fastapi uvicorn
+python -m agentguard.server
+# API running at http://localhost:8420
+# Interactive docs at http://localhost:8420/docs
+```
+
+```bash
+# Intercept a response
+curl -X POST http://localhost:8420/v1/intercept \
+  -H "Content-Type: application/json" \
+  -d '{"prompt":"Check my loan status","response":"Denied due to age","model":"gpt-4"}'
+
+# Generate BaFin compliance report
+curl -X POST http://localhost:8420/v1/report \
+  -d '{"template":"bafin","institution_name":"Demo Bank AG"}'
+```
+
 ---
 
 ## Architecture (No Magic)
@@ -141,6 +161,7 @@ User Prompt --> Inline Proxy --> Multi-Agent Core --> Safe Compliant Response + 
 
 | Module | Function |
 |--------|----------|
+| [`agentguard/server.py`](agentguard/server.py) | FastAPI HTTP server — `/v1/intercept`, `/v1/report`, `/v1/risk-assessment` |
 | [`agentguard/proxy.py`](agentguard/proxy.py) | Inline runtime proxy with 4 enforcement modes |
 | [`agentguard/policy_engine.py`](agentguard/policy_engine.py) | Configurable bias, PII, toxicity policies (EU AI Act protected attributes) |
 | [`agentguard/rag_engine.py`](agentguard/rag_engine.py) | RAG over regulations and internal policies |
