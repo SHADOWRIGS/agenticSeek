@@ -98,7 +98,27 @@ services:
       - agentic-seek-net
     extra_hosts:
       - "host.docker.internal:host-gateway"
-  
+  agentguard:
+    container_name: agentguard
+    profiles: ["agentguard"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8420:8420"
+    environment:
+      - AGENTGUARD_MODE=monitor-only
+      - AGENTGUARD_KNOWLEDGE_DIR=bank_knowledge
+      - AGENTGUARD_TURNOVER_EUR=500000000
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8420/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - agentic-seek-net
+
 volumes:
   redis-data:
   chrome_profiles:
